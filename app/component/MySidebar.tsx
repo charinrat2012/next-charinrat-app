@@ -22,11 +22,11 @@ export default function Sidebar() {
       </Link>
 
       <Link href="/spec">
-        <i className={`fas fa-list text-[32px] ${getIconColor("/spec")}   cursor-pointer`}></i>
+        <i className={`fa-solid fa-list-ul text-[32px] ${getIconColor("/spec")}   cursor-pointer`}></i>
       </Link>
 
       <Link href="/project">
-        <i className={`fas fa-briefcase text-[32px] ${getIconColor("/project")}   cursor-pointer`}></i>
+        <i className={`fa-solid fa-bag-shopping text-[32px] ${getIconColor("/project")}   cursor-pointer`}></i>
       </Link>
 
       <Link href="/skill">
@@ -34,7 +34,7 @@ export default function Sidebar() {
       </Link>
 
       <Link href="/contactme">
-        <i className={`fas fa-message text-[32px] ${getIconColor("/contactme")}   cursor-pointer`}></i>
+        <i className={`fa-regular fa-message text-[32px] ${getIconColor("/contactme")}   cursor-pointer`}></i>
       </Link>
     </div>
   );
